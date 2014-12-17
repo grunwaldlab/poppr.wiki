@@ -5,9 +5,17 @@ Necessary components
 - R
 - gcc
 
-### in your .gitignore file
+### Versioning in poppr
 
-This file lives in your home directory (for mac and unix). In this file, add two lines:
+Poppr is versioned by incrementing on the latest release with each git commit. For example:
+
+    v.1.1.2.99.40
+
+is 40 commits ahead of version 1.1.2.
+
+### in your home directory
+
+You should have a file called [`.gitconfig`](http://git-scm.com/docs/git-config). This file contains configurations for your copy of git. It allows you to set colors, user names, and emails. It also allows you to set aliases (or shortcuts). 
 
     [alias]
         pupdate = "!make update && git add . && git commit --amend --no-edit"
