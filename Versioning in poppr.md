@@ -12,11 +12,11 @@ This version is automatically incremented with a special git command detailed be
 
 ### Stable version
 
-The stable development version of poppr (ie. the one that contains minor improvements and bug fixes) lives on the master branch of the github repository.
+The stable development version of poppr (ie. the one that contains minor improvements and bug fixes) lives on the [`master`](https://github.com/grunwaldlab/poppr/tree/master) branch of the github repository.
 
 ### Development version
 
-The development version refers to a branch where major improvements are being tested. The branch where this version lives is called `devel`.
+The development version refers to a branch where major improvements are being tested. The branch where this version lives is called [`devel`](https://github.com/grunwaldlab/poppr/tree/devel).
 
 ### Incrementing version
 
