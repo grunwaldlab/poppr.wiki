@@ -36,7 +36,7 @@ This will update the `DESCRIPTION` file and the vignette files with the correct 
 
 This must be done manually. The way to do this is to use `git tag` as this becomes the basis for all subsequent versions. **IMPORTANT:** you must have it in the syntax "v.X.Y.X".
 
-    git tag -a v.X.Y.X -m "poppr version X.Y.Z"
+    git tag -a v.X.Y.Z -m "poppr version X.Y.Z"
     git pupdate
     git push
     git push origin v.X.Y.Z
