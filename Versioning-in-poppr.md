@@ -36,8 +36,14 @@ This will update the `DESCRIPTION` file and the vignette files with the correct 
 
 This must be done manually. The way to do this is to use `git tag` as this becomes the basis for all subsequent versions. **IMPORTANT:** you must have it in the syntax "v.X.Y.X".
 
+Step 1: Change the NEWS file to reflect the changes and commit.
+
+    git commit -a -m "update NEWS"
+
+Step 2: tag, update, and push.
+
     git tag -a v.X.Y.Z -m "poppr version X.Y.Z"
-    git pupdate
+    git pupdate # This will change all the documentation to X.Y.Z
     git push
     git push origin v.X.Y.Z
 
