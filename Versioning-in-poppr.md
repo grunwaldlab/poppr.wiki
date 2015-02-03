@@ -18,7 +18,7 @@ The stable development version of poppr (ie. the one that contains minor improve
 
 The development version refers to a branch where major improvements are being tested. The branch where this version lives is called [`devel`](https://github.com/grunwaldlab/poppr/tree/devel).
 
-### Incrementing version
+### Incrementing commit version
 
 The version should be automatically incremented before you push to the remote repository. Obviously, since this is based on git, you should have that installed. In your home directory, there should be a file called [`.gitconfig`](http://git-scm.com/docs/git-config). This file contains configurations for your copy of git. At the end of this file, place these two lines.
 
@@ -31,3 +31,13 @@ This will give you a quick git command to update the poppr version before you pu
     git pupdate
 
 This will update the `DESCRIPTION` file and the vignette files with the correct version number and then append the most recent commit. The script to automatically update based on the number of commits is based on [this stackoverflow answer](http://stackoverflow.com/a/24274717/2752888).
+
+### Incrementing Major, Minor, or Patch version
+
+This must be done manually. The way to do this is to use `git tag` as this becomes the basis for all subsequent versions. **IMPORTANT:** you must have it in the syntax "v.X.Y.X".
+
+    git tag -a v.X.Y.X -m "poppr version X.Y.Z"
+    git pupdate
+    git push
+    git push origin v.X.Y.Z
+
