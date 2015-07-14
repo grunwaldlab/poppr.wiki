@@ -90,3 +90,12 @@ exit
 ```
 
 After that, you can start from step 2 and skip to step 5 :)
+
+> Note: from here on, start step 2 with:
+
+```sh
+cd /path/to/poppr
+
+docker pull rocker/r-devel; \
+docker run --rm -ti -v $(pwd):/poppr rocker/r-devel:poppr-deps bash
+```
