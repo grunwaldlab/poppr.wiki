@@ -52,5 +52,5 @@ Step 2: tag, update, and push.
 git tag -a v.X.Y.Z -m "poppr version X.Y.Z"
 git pupdate # This will change all the documentation to X.Y.Z
 git push
-git push origin v.X.Y.Z
+git push origin --tags
 ```
