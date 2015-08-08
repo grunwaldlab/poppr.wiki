@@ -51,7 +51,7 @@ Step 2: tag, update, and push.
 ```sh
 git tag -a v.X.Y.Z -m "poppr version X.Y.Z" # Add a tag so pupdate can make changes
 git pupdate # This will change all the documentation to X.Y.Z
-git tag -d v.X.Y.Z                          # remove the tag because it's no longer associated with the commit
+git tag -d v.X.Y.Z # remove the tag because it's no longer associated with the commit
 git tag -a v.X.Y.Z -m "poppr version X.Y.Z" # add the tag again.
 git push
 git push origin --tags
