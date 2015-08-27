@@ -35,6 +35,23 @@ dock
 
 ### Step 3 - enter the container
 
+#### UPDATE 2015-08-26
+
+I have recently figured out how to actually make a container and host it.
+
+All you have to do to get things going is:
+
+```sh
+cd /path/to/poppr
+
+docker pull zkamvar/r-devel-san-poppr; \
+docker run --rm -ti -v $(pwd):/poppr zkamvar/r-devel-san-poppr bash
+```
+
+And then go directly to step 5!
+
+
+
 Now that Docker is started, you will want to pull the r-devel docker image and then enter it:
 
 ```sh
