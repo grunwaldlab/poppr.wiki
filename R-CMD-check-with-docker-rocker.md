@@ -31,7 +31,6 @@ All you have to do to get things going is:
 ```sh
 cd /path/to/poppr
 
-docker pull zkamvar/poppr-devel-docker; \
 docker run --rm -ti -v $(pwd):/poppr zkamvar/poppr-devel-docker bash
 ```
 ### Step 4 - Build and Check
@@ -40,8 +39,10 @@ One thing I didn't know is that apparently the development version of R is simpl
 
 ```sh 
 RD CMD build --resave-data --no-manual --no-build-vignettes poppr; \
-RD CMD check --as-cran poppr_*.tar.gz # or whatever version you have.
+RD CMD check --as-cran poppr_*.tar.gz # specify the version number if you've build multiple times.
 ```
+
+> If this fails, check the latest build in https://hub.docker.com/r/zkamvar/poppr-devel-docker/builds/ and search the log for the word 'failed'. Reinstall any packages that failed to install in the proper place.
 
 There will be warnings about memory leaks, but that comes from R itself. Don't worry about those (unless they specify a file that exists in poppr).
 
